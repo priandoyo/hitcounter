@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+visitor.db
+visitor.db-journal
+visitor.db-wal
+visitor.db-shm
+.env
